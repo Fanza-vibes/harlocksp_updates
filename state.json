@@ -1,5 +1,5 @@
 {
-  "last_match_id": 9112322449,
+  "last_match_id": 9113667754,
   "heroes": {
     "1": "Anti-Mage",
     "2": "Axe",
@@ -129,7 +129,7 @@
     "145": "Kez",
     "155": "Largo"
   },
-  "heroes_updated_at": "2026-11-23T23:15:45Z",
+  "heroes_updated_at": "2026-12-01T20:25:34Z",
   "telegram_offset": 973005540,
   "last_summary_date": "2026-11-30",
   "commands_version": 1
