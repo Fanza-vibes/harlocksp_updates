@@ -135,12 +135,6 @@
   "commands_version": 1,
   "pending_trivia": [
     {
-      "match_id": 9124023450,
-      "message_id": 399,
-      "since": 1796569271,
-      "requested": true
-    },
-    {
       "match_id": 9124149646,
       "message_id": 400,
       "since": 1796571945,
