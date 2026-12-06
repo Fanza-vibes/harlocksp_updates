@@ -1,5 +1,5 @@
 {
-  "last_match_id": 9123466682,
+  "last_match_id": 9123796643,
   "heroes": {
     "1": "Anti-Mage",
     "2": "Axe",
@@ -138,6 +138,12 @@
       "match_id": 9123466682,
       "message_id": 394,
       "since": 1796555135,
+      "requested": true
+    },
+    {
+      "match_id": 9123796643,
+      "message_id": 395,
+      "since": 1796564135,
       "requested": true
     }
   ]
