@@ -1,5 +1,5 @@
 {
-  "last_match_id": 9126468349,
+  "last_match_id": 9126584803,
   "heroes": {
     "1": "Anti-Mage",
     "2": "Axe",
@@ -132,5 +132,13 @@
   "heroes_updated_at": "2026-12-01T20:25:34Z",
   "telegram_offset": 973005541,
   "last_summary_date": "2026-12-06",
-  "commands_version": 1
+  "commands_version": 1,
+  "pending_trivia": [
+    {
+      "match_id": 9126584803,
+      "message_id": 419,
+      "since": 1796665552,
+      "requested": true
+    }
+  ]
 }
