@@ -132,13 +132,5 @@
   "heroes_updated_at": "2026-12-08T23:15:47Z",
   "telegram_offset": 973005543,
   "last_summary_date": "2026-12-11",
-  "commands_version": 1,
-  "pending_trivia": [
-    {
-      "match_id": 9138404138,
-      "message_id": 446,
-      "since": 1797102650,
-      "requested": true
-    }
-  ]
+  "commands_version": 1
 }
